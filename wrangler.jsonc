@@ -7,6 +7,13 @@
   "triggers": {
     "crons": ["* * * * *"]
   },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "amlak_monitor_db",
+      "database_id": "73e96853-5f41-4edd-a103-f8f7086fa704"
+    }
+  ],
   "observability": {
     "enabled": true
   }
